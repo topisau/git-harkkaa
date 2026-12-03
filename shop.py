@@ -1,2 +1,2 @@
-s = {3, 2, 1}
-print(sorted(s)[0])
+print("tervetuloa kauppaan")
+print("Muokkaus")
